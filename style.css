@@ -29,7 +29,9 @@ h2 {
     text-decoration-style: dotted;
 }
 
-
+h3 {
+    color: hsl(250, 70%, 40%);
+}
 
 section {
     padding: 15px;
