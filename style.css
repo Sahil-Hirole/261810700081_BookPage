@@ -1,0 +1,98 @@
+body {
+    font-family: Georgia, serif;
+    font-size: 17px;
+    line-height: 1.5;
+    background-color: beige;
+    margin: 0;
+}
+
+
+#site-header {
+    background-color: rgb(30, 40, 80);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+
+
+h1 {
+    font-size: 3rem;
+    letter-spacing: 3px;
+}
+
+
+
+h2 {
+    text-align: right;
+    text-decoration: underline;
+    text-decoration-style: dotted;
+}
+
+
+
+section {
+    padding: 15px;
+}
+
+.book-card {
+    display: inline-block;
+    width: 30%;
+    background-color: white;
+    border: 3px dashed black;
+    border-radius: 12px;
+    padding: 15px;
+    margin: 10px;
+}
+
+
+.book-card b {
+    color: hsl(120, 60%, 30%);
+}
+
+
+ul {
+    list-style-type: square;
+}
+
+
+/* CONTACT ITEMS */
+li {
+    margin: 10px;
+}
+
+
+/* CONTACT ICONS */
+li i {
+    color: rgb(30, 40, 80);
+    margin-right: 10px;
+}
+
+
+.button-section {
+    text-align: center;
+}
+
+button {
+    padding: 0.8em 1.5em;
+    border: 1px solid black;
+    border-radius: 8px;
+    background-color: rgb(30, 40, 80);
+    color: white;
+    margin: 5px;
+}
+
+
+
+button:hover {
+    background-color: orange;
+    color: black;
+}
+
+
+footer {
+    background-color: rgb(30, 40, 80);
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
