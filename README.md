@@ -2,7 +2,7 @@
 
 **Name:** Sahil Shashikant Hirole
 
-**Registration Number:**: 261810700081
+**Registration Number:** 261810700081
 
 ## About the Project
 
